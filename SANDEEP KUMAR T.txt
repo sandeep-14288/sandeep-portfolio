@@ -1,0 +1,32 @@
+SANDEEP KUMAR T
+ +91 9398911411 — tellamsandeep14@gmail.com
+ Summary
+ B.Tech student in Electronics and Communication Engineering with a strong foundation in electronics,
+ IoT, and embedded systems. Enthusiastic about building innovative solutions through academic and
+ personal projects. Dedicated to continuous learning, teamwork, and applying technical skills to real
+world applications.
+ Education
+ Diploma in Electronics and Communication Engineering (ECE)
+ Andhra Polytechnic, Kakinada, Andhra Pradesh
+ B.Tech in Electronics and Communication Engineering (Pursuing)
+ Aditya College of Engineering and Technology, Surampalem
+ Skills
+ • Technical Skills: Microsoft Excel, Microsoft Word, Basic Python
+ 2021–2024
+ 2024–2026 (Expected)
+ • Analytical Skills: Problem-solving, Critical Thinking, Data Interpretation, Logical Reasoning
+ • Other Skills: Communication, Teamwork, Adaptability, Continuous Learning
+ Projects
+ • GESTURE SYNC– IoT-based Presentation Control System — Built with Flex Sensors,
+ MPU6050, ESP32, and Raspberry Pi Pico for gesture-based wireless control and secure authentica
+tion.
+ Mini Projects
+ • Self-Balancing Robot — Two-wheeled robot using gyroscope/accelerometer with real-time bal
+ance control.
+ • Smart Water Control System — IoT-based system with sensors and microcontrollers to auto
+mate water flow and reduce wastage.
+ Certificates
+ • APSSDC Internship– Cloud Computing and DevOps (2025)
+ Interests
+ Working with domain-specific datasets such as financial, healthcare, or social media data. Passionate
+ about discovering insights and applying data-driven decision-making
